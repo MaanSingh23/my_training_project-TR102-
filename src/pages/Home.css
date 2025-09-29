@@ -1,0 +1,147 @@
+/* Layout */
+.app-container {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(135deg, #a8edea, #fed6e3);
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 20px;
+  margin: 20px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+}
+
+.sidebar-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-menu li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 14px 0;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #444;
+  transition: 0.2s ease;
+}
+
+.sidebar-menu li:hover {
+  color: #000;
+  font-weight: 600;
+}
+
+/* Main */
+.main-content {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.75);
+  margin: 20px;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  overflow-y: auto;
+}
+
+.app-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+/* Search */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 10px 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: transparent;
+}
+
+.search-icon {
+  color: #666;
+  margin-right: 10px;
+}
+
+/* Notes Grid */
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 22px;
+}
+
+/* Note Card */
+.note-card {
+  padding: 20px;
+  border-radius: 16px;
+  color: #222;
+  font-size: 0.95rem;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-6px) scale(1.02);
+}
+
+.note-card h3 {
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* Different colors for notes */
+.color-0 { background: #ffeaa7; }
+.color-1 { background: #81ecec; }
+.color-2 { background: #74b9ff; }
+.color-3 { background: #fab1a0; }
+
+/* Delete Button */
+.delete-btn {
+  margin-top: 15px;
+  background: #ff4d4f;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: #e84118;
+}
+
+/* Empty */
+.empty-msg {
+  text-align: center;
+  color: #666;
+  font-size: 1.1rem;
+  grid-column: span 2;
+}

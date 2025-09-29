@@ -1,0 +1,105 @@
+/* Form container */
+.form-container {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Open button */
+.open-btn {
+  background: #4a90e2;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.open-btn:hover {
+  background: #357ab7;
+}
+
+/* Note form */
+.note-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  max-width: 450px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+/* Header */
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.form-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #888;
+  transition: 0.2s ease;
+}
+
+.close-btn:hover {
+  color: #000;
+}
+
+/* Inputs */
+.form-group {
+  margin-top: 15px;
+}
+
+.form-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border: 1px solid #4a90e2;
+}
+
+/* Save Button */
+.form-button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  background: #4a90e2;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.form-button:hover {
+  background: #357ab7;
+}

@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  /* custom base styles */
+}
+
+@layer components {
+  /* custom components */
+}
+
+@layer utilities {
+  /* custom utilities */
+}
